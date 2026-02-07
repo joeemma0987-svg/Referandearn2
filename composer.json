@@ -1,0 +1,11 @@
+{
+    "name": "telegram-bot/ghp-bot",
+    "description": "Telegram Bot for Render.com",
+    "type": "project",
+    "require": {
+        "php": ">=8.1"
+    },
+    "autoload": {
+        "files": ["index.php"]
+    }
+}
